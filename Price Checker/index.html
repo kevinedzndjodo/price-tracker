@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PRICE CHECKER</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div id="container">
+      <h1 class="text-4xl font-bold p-2 text-center mt-8">PRICE CHECKER</h1>
+
+      <p class="text-md text-center mt-2 text-gray-600">
+        Verify your price based on your tenure.
+      </p>
+
+      <h3 class="text-lg font-semibold mt-4 text-center">
+        Choose your service:
+      </h3>
+
+      <div id="services" class="grid grid-cols-2 md:grid-cols-3 gap-4 mt-4 p-8">
+        <div class="bg-red-500 p-4 rounded-lg shadow">
+          <h4 class="text-xl font-bold">Netflix</h4>
+          <p class="text-gray-100">Stream your favorite shows and movies.</p>
+        </div>
+        <div class="bg-blue-500 p-4 rounded-lg shadow">
+          <h4 class="text-xl font-bold">Disney+</h4>
+          <p class="text-gray-100">
+            Enjoy Disney, Pixar, Marvel, and Star Wars content.
+          </p>
+        </div>
+        <div class="bg-green-500 p-4 rounded-lg shadow">
+          <h4 class="text-xl font-bold">Prime Video</h4>
+          <p class="text-gray-100">
+            Watch Amazon's original series and movies.
+          </p>
+        </div>
+        <div class="bg-yellow-500 p-4 rounded-lg shadow">
+          <h4 class="text-xl font-bold">Crunchyroll</h4>
+          <p class="text-gray-100">
+            Watch anime and Asian content.
+          </p>
+        </div>
+      </div>
+
+      <input 
+        type="number"
+        id="tenure"
+        placeholder="Enter your tenure in months"
+        class="border p-2 rounded-lg w-full max-w-xs mx-auto block mt-4"
+      />
+
+      <div class="text-center bg-gray-100 p-4 rounded-lg shadow mt-4 p-8">
+        <div id="priceDisplay" class="grid grid-cols-1 gap-4 mt-4 text-lg font-semibold">
+            <p id="netflixPrice" class="text-gray-700">Netflix Price: <span id="netflixValue">0.00 XAF</span></p>
+            <p id="disneyPrice" class="text-gray-700">Disney+ Price: <span id="disneyValue">0.00 XAF</span></p>
+            <p id="primeVideoPrice" class="text-gray-700">Prime Video Price: <span id="primeVideoValue">0.00 XAF</span></p>
+            <p id="crunchyrollPrice" class="text-gray-700">Crunchyroll Price: <span id="crunchyrollValue">0.00 XAF</span></p>
+        </div> 
+        <button
+          id="checkPrice"
+          class="bg-blue-500 text-white p-2 rounded-lg mt-4 hover:bg-blue-600"
+        >
+          Check Price
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
